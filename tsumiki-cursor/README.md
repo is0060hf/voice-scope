@@ -49,6 +49,8 @@ tsumiki-cursor/
 要件定義 → テストケース作成 → Red → Green → Refactor → 検証
 ```
 
+注: v0 では CLI の Red/Green/Refactor/Verify フェーズは廃止しました。以降はプロンプト駆動で実施してください（`.spec-workflow/specs/<spec-name>/tests/` 参照）。
+
 ### 3. リバースエンジニアリング
 
 ```

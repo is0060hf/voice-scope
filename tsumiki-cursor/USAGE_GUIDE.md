@@ -57,11 +57,11 @@
 2. 設計文書（`.spec-workflow/specs/<spec-name>/design.md`）を基にタスクを細分化
 3. 依存関係と優先順位を設定
 
-#### TDD実装フェーズ
+#### TDD実装フェーズ（CLIフェーズは廃止、プロンプト駆動）
 
 1. タスクごとにTDDサイクルを実行（`.spec-workflow/specs/<spec-name>/tests/test_spec.md` を併用）
-2. Red → Green → Refactorの順序を厳守
-3. 各フェーズでテストを実行
+2. Red → Green → Refactor の順序を厳守（CLIメニューの各フェーズはガイドのみ）
+3. 各フェーズでテストを実行（2〜5は CLI から削除済みのためプロンプトで誘導）
 
 ### 4. 推奨されるプロジェクト構造
 
