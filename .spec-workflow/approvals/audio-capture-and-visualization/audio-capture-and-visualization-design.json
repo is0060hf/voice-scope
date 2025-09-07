@@ -1,1 +1,18 @@
-{"id": "audio-capture-and-visualization-design", "title": "audio-capture-and-visualization / design.md の承認リクエスト", "filePath": "specs/audio-capture-and-visualization/design.md", "type": "document", "status": "pending", "createdAt": "2025-09-07T06:33:45Z", "metadata": {"spec": "audio-capture-and-visualization", "document": "design"}, "category": "spec", "categoryName": "audio-capture-and-visualization", "requestedAt": "2025-09-07T06:33:45Z", "requestedBy": "system"}
+{
+  "id": "audio-capture-and-visualization-design",
+  "title": "audio-capture-and-visualization / design.md の承認リクエスト",
+  "filePath": "specs/audio-capture-and-visualization/design.md",
+  "type": "document",
+  "status": "approved",
+  "createdAt": "2025-09-07T06:33:45Z",
+  "metadata": {
+    "spec": "audio-capture-and-visualization",
+    "document": "design"
+  },
+  "category": "spec",
+  "categoryName": "audio-capture-and-visualization",
+  "requestedAt": "2025-09-07T06:33:45Z",
+  "requestedBy": "system",
+  "response": "Approved via dashboard",
+  "respondedAt": "2025-09-07T09:47:38.715Z"
+}

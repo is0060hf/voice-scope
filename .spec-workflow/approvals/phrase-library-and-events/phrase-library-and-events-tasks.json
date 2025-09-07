@@ -1,1 +1,18 @@
-{"id": "phrase-library-and-events-tasks", "title": "phrase-library-and-events / tasks.md の承認リクエスト", "filePath": "specs/phrase-library-and-events/tasks.md", "type": "document", "status": "pending", "createdAt": "2025-09-07T06:33:45Z", "metadata": {"spec": "phrase-library-and-events", "document": "tasks"}, "category": "spec", "categoryName": "phrase-library-and-events", "requestedAt": "2025-09-07T06:33:45Z", "requestedBy": "system"}
+{
+  "id": "phrase-library-and-events-tasks",
+  "title": "phrase-library-and-events / tasks.md の承認リクエスト",
+  "filePath": "specs/phrase-library-and-events/tasks.md",
+  "type": "document",
+  "status": "approved",
+  "createdAt": "2025-09-07T06:33:45Z",
+  "metadata": {
+    "spec": "phrase-library-and-events",
+    "document": "tasks"
+  },
+  "category": "spec",
+  "categoryName": "phrase-library-and-events",
+  "requestedAt": "2025-09-07T06:33:45Z",
+  "requestedBy": "system",
+  "response": "Approved via dashboard",
+  "respondedAt": "2025-09-07T09:47:50.500Z"
+}

@@ -1,1 +1,18 @@
-{"id": "voice-quality-diagnosis-design", "title": "voice-quality-diagnosis / design.md の承認リクエスト", "filePath": "specs/voice-quality-diagnosis/design.md", "type": "document", "status": "pending", "createdAt": "2025-09-07T06:33:45Z", "metadata": {"spec": "voice-quality-diagnosis", "document": "design"}, "category": "spec", "categoryName": "voice-quality-diagnosis", "requestedAt": "2025-09-07T06:33:45Z", "requestedBy": "system"}
+{
+  "id": "voice-quality-diagnosis-design",
+  "title": "voice-quality-diagnosis / design.md の承認リクエスト",
+  "filePath": "specs/voice-quality-diagnosis/design.md",
+  "type": "document",
+  "status": "approved",
+  "createdAt": "2025-09-07T06:33:45Z",
+  "metadata": {
+    "spec": "voice-quality-diagnosis",
+    "document": "design"
+  },
+  "category": "spec",
+  "categoryName": "voice-quality-diagnosis",
+  "requestedAt": "2025-09-07T06:33:45Z",
+  "requestedBy": "system",
+  "response": "Approved via dashboard",
+  "respondedAt": "2025-09-07T09:47:52.451Z"
+}

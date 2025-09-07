@@ -1,1 +1,18 @@
-{"id": "duet-collab-diagnosis-design", "title": "duet-collab-diagnosis / design.md の承認リクエスト", "filePath": "specs/duet-collab-diagnosis/design.md", "type": "document", "status": "pending", "createdAt": "2025-09-07T06:33:45Z", "metadata": {"spec": "duet-collab-diagnosis", "document": "design"}, "category": "spec", "categoryName": "duet-collab-diagnosis", "requestedAt": "2025-09-07T06:33:45Z", "requestedBy": "system"}
+{
+  "id": "duet-collab-diagnosis-design",
+  "title": "duet-collab-diagnosis / design.md の承認リクエスト",
+  "filePath": "specs/duet-collab-diagnosis/design.md",
+  "type": "document",
+  "status": "approved",
+  "createdAt": "2025-09-07T06:33:45Z",
+  "metadata": {
+    "spec": "duet-collab-diagnosis",
+    "document": "design"
+  },
+  "category": "spec",
+  "categoryName": "duet-collab-diagnosis",
+  "requestedAt": "2025-09-07T06:33:45Z",
+  "requestedBy": "system",
+  "response": "Approved via dashboard",
+  "respondedAt": "2025-09-07T09:47:45.206Z"
+}

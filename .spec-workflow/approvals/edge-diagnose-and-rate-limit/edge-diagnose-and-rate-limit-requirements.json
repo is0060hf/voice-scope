@@ -1,1 +1,18 @@
-{"id": "edge-diagnose-and-rate-limit-requirements", "title": "edge-diagnose-and-rate-limit / requirements.md の承認リクエスト", "filePath": "specs/edge-diagnose-and-rate-limit/requirements.md", "type": "document", "status": "pending", "createdAt": "2025-09-07T06:33:45Z", "metadata": {"spec": "edge-diagnose-and-rate-limit", "document": "requirements"}, "category": "spec", "categoryName": "edge-diagnose-and-rate-limit", "requestedAt": "2025-09-07T06:33:45Z", "requestedBy": "system"}
+{
+  "id": "edge-diagnose-and-rate-limit-requirements",
+  "title": "edge-diagnose-and-rate-limit / requirements.md の承認リクエスト",
+  "filePath": "specs/edge-diagnose-and-rate-limit/requirements.md",
+  "type": "document",
+  "status": "approved",
+  "createdAt": "2025-09-07T06:33:45Z",
+  "metadata": {
+    "spec": "edge-diagnose-and-rate-limit",
+    "document": "requirements"
+  },
+  "category": "spec",
+  "categoryName": "edge-diagnose-and-rate-limit",
+  "requestedAt": "2025-09-07T06:33:45Z",
+  "requestedBy": "system",
+  "response": "Approved via dashboard",
+  "respondedAt": "2025-09-07T09:47:46.818Z"
+}

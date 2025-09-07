@@ -1,1 +1,18 @@
-{"id": "ranking-and-gamification-tasks", "title": "ranking-and-gamification / tasks.md の承認リクエスト", "filePath": "specs/ranking-and-gamification/tasks.md", "type": "document", "status": "pending", "createdAt": "2025-09-07T06:33:45Z", "metadata": {"spec": "ranking-and-gamification", "document": "tasks"}, "category": "spec", "categoryName": "ranking-and-gamification", "requestedAt": "2025-09-07T06:33:45Z", "requestedBy": "system"}
+{
+  "id": "ranking-and-gamification-tasks",
+  "title": "ranking-and-gamification / tasks.md の承認リクエスト",
+  "filePath": "specs/ranking-and-gamification/tasks.md",
+  "type": "document",
+  "status": "approved",
+  "createdAt": "2025-09-07T06:33:45Z",
+  "metadata": {
+    "spec": "ranking-and-gamification",
+    "document": "tasks"
+  },
+  "category": "spec",
+  "categoryName": "ranking-and-gamification",
+  "requestedAt": "2025-09-07T06:33:45Z",
+  "requestedBy": "system",
+  "response": "Approved via dashboard",
+  "respondedAt": "2025-09-07T09:47:51.458Z"
+}

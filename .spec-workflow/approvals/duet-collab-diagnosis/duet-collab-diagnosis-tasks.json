@@ -1,1 +1,18 @@
-{"id": "duet-collab-diagnosis-tasks", "title": "duet-collab-diagnosis / tasks.md の承認リクエスト", "filePath": "specs/duet-collab-diagnosis/tasks.md", "type": "document", "status": "pending", "createdAt": "2025-09-07T06:33:45Z", "metadata": {"spec": "duet-collab-diagnosis", "document": "tasks"}, "category": "spec", "categoryName": "duet-collab-diagnosis", "requestedAt": "2025-09-07T06:33:45Z", "requestedBy": "system"}
+{
+  "id": "duet-collab-diagnosis-tasks",
+  "title": "duet-collab-diagnosis / tasks.md の承認リクエスト",
+  "filePath": "specs/duet-collab-diagnosis/tasks.md",
+  "type": "document",
+  "status": "approved",
+  "createdAt": "2025-09-07T06:33:45Z",
+  "metadata": {
+    "spec": "duet-collab-diagnosis",
+    "document": "tasks"
+  },
+  "category": "spec",
+  "categoryName": "duet-collab-diagnosis",
+  "requestedAt": "2025-09-07T06:33:45Z",
+  "requestedBy": "system",
+  "response": "Approved via dashboard",
+  "respondedAt": "2025-09-07T09:47:45.992Z"
+}

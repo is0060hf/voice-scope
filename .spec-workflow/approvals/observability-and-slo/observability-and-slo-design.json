@@ -1,1 +1,18 @@
-{"id": "observability-and-slo-design", "title": "observability-and-slo / design.md の承認リクエスト", "filePath": "specs/observability-and-slo/design.md", "type": "document", "status": "pending", "createdAt": "2025-09-07T06:33:45Z", "metadata": {"spec": "observability-and-slo", "document": "design"}, "category": "spec", "categoryName": "observability-and-slo", "requestedAt": "2025-09-07T06:33:45Z", "requestedBy": "system"}
+{
+  "id": "observability-and-slo-design",
+  "title": "observability-and-slo / design.md の承認リクエスト",
+  "filePath": "specs/observability-and-slo/design.md",
+  "type": "document",
+  "status": "approved",
+  "createdAt": "2025-09-07T06:33:45Z",
+  "metadata": {
+    "spec": "observability-and-slo",
+    "document": "design"
+  },
+  "category": "spec",
+  "categoryName": "observability-and-slo",
+  "requestedAt": "2025-09-07T06:33:45Z",
+  "requestedBy": "system",
+  "response": "Approved via dashboard",
+  "respondedAt": "2025-09-07T09:47:48.694Z"
+}

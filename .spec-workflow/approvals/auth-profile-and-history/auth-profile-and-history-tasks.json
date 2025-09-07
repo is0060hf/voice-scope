@@ -1,1 +1,18 @@
-{"id": "auth-profile-and-history-tasks", "title": "auth-profile-and-history / tasks.md の承認リクエスト", "filePath": "specs/auth-profile-and-history/tasks.md", "type": "document", "status": "pending", "createdAt": "2025-09-07T06:33:45Z", "metadata": {"spec": "auth-profile-and-history", "document": "tasks"}, "category": "spec", "categoryName": "auth-profile-and-history", "requestedAt": "2025-09-07T06:33:45Z", "requestedBy": "system"}
+{
+  "id": "auth-profile-and-history-tasks",
+  "title": "auth-profile-and-history / tasks.md の承認リクエスト",
+  "filePath": "specs/auth-profile-and-history/tasks.md",
+  "type": "document",
+  "status": "approved",
+  "createdAt": "2025-09-07T06:33:45Z",
+  "metadata": {
+    "spec": "auth-profile-and-history",
+    "document": "tasks"
+  },
+  "category": "spec",
+  "categoryName": "auth-profile-and-history",
+  "requestedAt": "2025-09-07T06:33:45Z",
+  "requestedBy": "system",
+  "response": "Approved via dashboard",
+  "respondedAt": "2025-09-07T09:47:43.423Z"
+}
