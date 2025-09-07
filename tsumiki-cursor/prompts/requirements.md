@@ -4,7 +4,7 @@
 
 ```
 以下の概要に基づいて、詳細な要件定義書を作成してください。
-要件定義書テンプレート（tsumiki-cursor/docs/requirements/requirements.md）に従って記載してください。
+要件定義書（.spec-workflow/specs/{spec-name}/requirements.md）に従って記載してください（当該Specの要件を更新する場合）。
 
 【プロジェクト概要】
 {プロジェクトの概要をここに記載}

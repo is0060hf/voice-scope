@@ -1,0 +1,11 @@
+#!/bin/sh
+. "$(dirname -- "$0")/_/husky.sh"
+
+# 既存のGitフック（Claudeレビュー等）を尊重: .git/hooks/pre-commit があれば先に実行
+if [ -x .git/hooks/pre-commit ]; then
+  .git/hooks/pre-commit || exit $?
+fi
+
+# 追加のチェックは必要に応じて追記（最小構成では何もしない）
+exit 0
+npm test

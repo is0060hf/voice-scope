@@ -7,7 +7,15 @@ set -e
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" &> /dev/null && pwd)"
 PROJECT_ROOT="$(cd "$SCRIPT_DIR/../.." &> /dev/null && pwd)"
 TSUMIKI_DIR="$PROJECT_ROOT/tsumiki-cursor"
-DOCS_DIR="$TSUMIKI_DIR/docs"
+
+# spec-workflow 参照モード検出
+if [ -d "$PROJECT_ROOT/.spec-workflow/specs" ]; then
+  DOCS_DIR="$PROJECT_ROOT/.spec-workflow/specs"
+  SW_MODE=1
+else
+  DOCS_DIR="$TSUMIKI_DIR/docs"
+  SW_MODE=0
+fi
 
 # カラー定義
 RED='\033[0;31m'
@@ -22,8 +30,10 @@ echo -e "${BLUE}  Tsumiki for Cursor - TDDフロー${NC}"
 echo -e "${BLUE}================================================${NC}"
 echo ""
 
-# ディレクトリの作成
-mkdir -p "$DOCS_DIR/tests"
+# ディレクトリの作成（spec-workflow モード時は各 spec 配下に tests を作成して運用）
+if [ "$SW_MODE" -eq 0 ]; then
+  mkdir -p "$DOCS_DIR/tests"
+fi
 
 # TDDフェーズ選択
 echo -e "${GREEN}実行するTDDフェーズを選択してください:${NC}"
@@ -39,9 +49,13 @@ read -r phase
 case $phase in
     1)
         echo -e "\n${YELLOW}=== テスト仕様作成フェーズ ===${NC}"
-        cp "$TSUMIKI_DIR/templates/tests/template.md" "$DOCS_DIR/tests/test_spec.md"
-        echo "テスト仕様書テンプレートを作成しました: $DOCS_DIR/tests/test_spec.md"
-        echo "Cursorで開いて、AIにテスト仕様の作成を依頼してください。"
+        if [ "$SW_MODE" -eq 1 ]; then
+          echo "spec-workflow モード: .spec-workflow/specs/<spec-name>/tests/test_spec.md を作成/更新してください。"
+        else
+          cp "$TSUMIKI_DIR/templates/tests/template.md" "$DOCS_DIR/tests/test_spec.md"
+          echo "テスト仕様書テンプレートを作成しました: $DOCS_DIR/tests/test_spec.md"
+          echo "Cursorで開いて、AIにテスト仕様の作成を依頼してください。"
+        fi
         ;;
     2)
         echo -e "\n${RED}=== Red - テスト実装フェーズ ===${NC}"

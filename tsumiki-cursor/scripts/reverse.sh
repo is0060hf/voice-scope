@@ -7,7 +7,15 @@ set -e
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" &> /dev/null && pwd)"
 PROJECT_ROOT="$(cd "$SCRIPT_DIR/../.." &> /dev/null && pwd)"
 TSUMIKI_DIR="$PROJECT_ROOT/tsumiki-cursor"
-DOCS_DIR="$TSUMIKI_DIR/docs"
+
+# spec-workflow 参照モード検出
+if [ -d "$PROJECT_ROOT/.spec-workflow/specs" ]; then
+  DOCS_DIR="$PROJECT_ROOT/.spec-workflow/specs"
+  SW_MODE=1
+else
+  DOCS_DIR="$TSUMIKI_DIR/docs"
+  SW_MODE=0
+fi
 
 # カラー定義
 GREEN='\033[0;32m'
@@ -22,8 +30,12 @@ echo -e "${PURPLE}  Tsumiki for Cursor - リバースエンジニアリング${N
 echo -e "${PURPLE}================================================${NC}"
 echo ""
 
-# ディレクトリの作成
-mkdir -p "$DOCS_DIR"/{reverse,requirements,design,tasks,tests}
+# ディレクトリの作成（spec-workflow モード時は reverse の一時出力のみ）
+if [ "$SW_MODE" -eq 1 ]; then
+  mkdir -p "$DOCS_DIR"/reverse
+else
+  mkdir -p "$DOCS_DIR"/{reverse,requirements,design,tasks,tests}
+fi
 
 # リバースエンジニアリングフェーズ選択
 echo -e "${GREEN}実行するリバースエンジニアリングを選択してください:${NC}"
@@ -72,32 +84,55 @@ case $phase in
 EOF
         echo "コード分析プロンプトを作成しました: $DOCS_DIR/reverse/analysis_prompt.md"
         echo "このプロンプトを使用してAIにコード分析を依頼してください。"
+        if [ "$SW_MODE" -eq 1 ]; then
+          echo "spec-workflow モード: 生成/更新は .spec-workflow/specs/<spec-name> 配下の requirements/design/tasks に反映してください。"
+        fi
         ;;
     2)
         echo -e "\n${YELLOW}=== タスク逆生成フェーズ ===${NC}"
         echo "既存コードからタスク一覧を逆生成します。"
-        cp "$TSUMIKI_DIR/templates/tasks/template.md" "$DOCS_DIR/reverse/tasks_reverse.md"
+        if [ "$SW_MODE" -eq 1 ]; then
+          cp "$TSUMIKI_DIR/templates/tasks/template.md" "$DOCS_DIR/reverse/tasks_reverse.md"
+          echo "完了後、.spec-workflow/specs/<spec-name>/tasks.md に転記・統合してください。"
+        else
+          cp "$TSUMIKI_DIR/templates/tasks/template.md" "$DOCS_DIR/reverse/tasks_reverse.md"
+        fi
         echo "プロンプト例:"
         echo "「既存のコードベースを分析し、実装されている機能をタスクとして整理してください。」"
         ;;
     3)
         echo -e "\n${YELLOW}=== 設計逆生成フェーズ ===${NC}"
         echo "既存コードから設計文書を逆生成します。"
-        cp "$TSUMIKI_DIR/templates/design/template.md" "$DOCS_DIR/reverse/design_reverse.md"
+        if [ "$SW_MODE" -eq 1 ]; then
+          cp "$TSUMIKI_DIR/templates/design/template.md" "$DOCS_DIR/reverse/design_reverse.md"
+          echo "完了後、.spec-workflow/specs/<spec-name>/design.md に転記・統合してください。"
+        else
+          cp "$TSUMIKI_DIR/templates/design/template.md" "$DOCS_DIR/reverse/design_reverse.md"
+        fi
         echo "プロンプト例:"
         echo "「既存のコードベースから、アーキテクチャとデータベース設計を抽出して設計文書を作成してください。」"
         ;;
     4)
         echo -e "\n${YELLOW}=== 仕様逆生成フェーズ ===${NC}"
         echo "既存コードからテスト仕様を逆生成します。"
-        cp "$TSUMIKI_DIR/templates/tests/template.md" "$DOCS_DIR/reverse/test_spec_reverse.md"
+        if [ "$SW_MODE" -eq 1 ]; then
+          cp "$TSUMIKI_DIR/templates/tests/template.md" "$DOCS_DIR/reverse/test_spec_reverse.md"
+          echo ".spec-workflow/specs/<spec-name>/tests/test_spec.md に統合してください（必要に応じ作成）。"
+        else
+          cp "$TSUMIKI_DIR/templates/tests/template.md" "$DOCS_DIR/reverse/test_spec_reverse.md"
+        fi
         echo "プロンプト例:"
         echo "「既存のコードとテストから、テスト仕様書を逆生成してください。」"
         ;;
     5)
         echo -e "\n${YELLOW}=== 要件逆生成フェーズ ===${NC}"
         echo "全分析結果から要件定義書を逆生成します。"
-        cp "$TSUMIKI_DIR/templates/requirements/template.md" "$DOCS_DIR/reverse/requirements_reverse.md"
+        if [ "$SW_MODE" -eq 1 ]; then
+          cp "$TSUMIKI_DIR/templates/requirements/template.md" "$DOCS_DIR/reverse/requirements_reverse.md"
+          echo "完了後、.spec-workflow/specs/<spec-name>/requirements.md に統合してください。"
+        else
+          cp "$TSUMIKI_DIR/templates/requirements/template.md" "$DOCS_DIR/reverse/requirements_reverse.md"
+        fi
         echo "プロンプト例:"
         echo "「これまでの分析結果から、このシステムの要件定義書を逆生成してください。」"
         ;;

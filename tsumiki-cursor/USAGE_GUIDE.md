@@ -47,19 +47,19 @@
 
 #### 設計フェーズ
 
-1. `tsumiki-cursor/docs/design/design.md`を開く
-2. 要件定義書を参照しながらAIに設計を依頼
+1. `.spec-workflow/specs/<spec-name>/design.md` を開く（存在すればこちらを参照）
+2. 要件定義（`.spec-workflow/specs/<spec-name>/requirements.md`）を参照しながらAIに設計を依頼
 3. 生成された設計をレビュー・修正
 
 #### タスク分割フェーズ
 
-1. `tsumiki-cursor/docs/tasks/tasks.md`を開く
-2. 設計文書を基にタスクを細分化
+1. `.spec-workflow/specs/<spec-name>/tasks.md` を開く（チェックボックス形式）
+2. 設計文書（`.spec-workflow/specs/<spec-name>/design.md`）を基にタスクを細分化
 3. 依存関係と優先順位を設定
 
 #### TDD実装フェーズ
 
-1. タスクごとにTDDサイクルを実行
+1. タスクごとにTDDサイクルを実行（`.spec-workflow/specs/<spec-name>/tests/test_spec.md` を併用）
 2. Red → Green → Refactorの順序を厳守
 3. 各フェーズでテストを実行
 

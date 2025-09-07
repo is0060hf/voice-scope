@@ -24,6 +24,17 @@ tsumiki-cursor/
 └── docs/             # プロジェクト文書
 ```
 
+## .spec-workflow 参照モード
+
+このリポジトリに `.spec-workflow/specs/` が存在する場合、tsumiki-cursor は内部の `docs/` を生成せず、既存の Spec 文書を参照します。
+
+- 要件: `.spec-workflow/specs/<spec-name>/requirements.md`
+- 設計: `.spec-workflow/specs/<spec-name>/design.md`
+- タスク: `.spec-workflow/specs/<spec-name>/tasks.md`（チェックボックス形式）
+- テスト仕様: `.spec-workflow/specs/<spec-name>/tests/test_spec.md`（必要に応じて作成）
+
+スクリプト `scripts/kairo.sh` / `scripts/tdd.sh` / `scripts/reverse.sh` は、参照モード時に上記パスを案内します。
+
 ## 開発フロー
 
 ### 1. Kairo（回路）フロー

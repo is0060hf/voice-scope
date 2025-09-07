@@ -3,9 +3,9 @@
 ## 基本プロンプト
 
 ```
-設計文書（tsumiki-cursor/docs/design/design.md）に基づいて、
+設計文書（.spec-workflow/specs/{spec-name}/design.md）に基づいて、
 実装タスクを適切に分割してください。
-タスク管理テンプレート（tsumiki-cursor/docs/tasks/tasks.md）に従って記載してください。
+タスク管理（.spec-workflow/specs/{spec-name}/tasks.md）に従って記載してください（当該Specのタスクを更新する場合）。
 
 タスク分割の基準：
 1. 各タスクは1-2日で完了できる粒度

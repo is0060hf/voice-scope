@@ -4,7 +4,7 @@
 
 ```
 機能要件に基づいて、詳細なテスト仕様を作成してください。
-テスト仕様書テンプレート（tsumiki-cursor/docs/tests/test_spec.md）に従って記載してください。
+テスト仕様書は `.spec-workflow/specs/{spec-name}/tests/test_spec.md`（必要に応じて作成）に記載してください。
 
 以下の観点でテストケースを設計してください：
 1. 正常系テスト

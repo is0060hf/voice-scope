@@ -3,9 +3,9 @@
 ## 基本プロンプト
 
 ```
-要件定義書（tsumiki-cursor/docs/requirements/requirements.md）に基づいて、
+要件定義書（.spec-workflow/specs/{spec-name}/requirements.md）に基づいて、
 詳細な設計文書を作成してください。
-設計文書テンプレート（tsumiki-cursor/docs/design/design.md）に従って記載してください。
+設計文書（.spec-workflow/specs/{spec-name}/design.md）に従って記載してください（当該Specの設計を更新する場合）。
 
 設計文書には以下を含めてください：
 1. システム全体のアーキテクチャ図
