@@ -1,0 +1,9 @@
+project_name: voice-scope
+language: typescript
+source_paths:
+  - app
+  - components
+  - lib
+  - hooks
+  - scripts
+

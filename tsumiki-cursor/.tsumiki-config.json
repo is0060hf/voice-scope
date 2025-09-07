@@ -1,0 +1,13 @@
+{
+  "project": {
+    "name": "sleep-mentor",
+    "version": "1.0.0",
+    "framework": "tsumiki-cursor"
+  },
+  "settings": {
+    "language": "ja",
+    "testFramework": "vitest",
+    "linter": "eslint",
+    "formatter": "prettier"
+  }
+}
